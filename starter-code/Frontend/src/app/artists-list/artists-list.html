@@ -1,0 +1,54 @@
+<div class="page-header">
+  <div>
+    <h1>Artists</h1>
+    <p class="subtitle">All imported artists</p>
+  </div>
+
+  <div class="actions">
+    <a class="button" routerLink="/artists/upload">Upload festival file</a>
+
+    <!-- Trigger loading, disable while loading -->
+    <button class="button secondary">Refresh</button>
+  </div>
+</div>
+
+<!-- Loading indicator, display only while loading -->
+<p class="hint">Loading…</p>
+
+<!-- Error message, display only if error -->
+<div class="alert error">
+  <strong>Error:</strong> {{ 'TODO' }}
+</div>
+
+<!-- Empty state, display only if no artists -->
+<div class="empty">
+  <p>No artists yet.</p>
+  <p class="hint">Upload a festival file to get started.</p>
+</div>
+
+<!-- Artists table, display only if artists exist -->
+<div class="card">
+  <table class="table">
+    <thead>
+      <tr>
+        <th class="col-id">Id</th>
+        <th>Name</th>
+        <th>18+</th>
+        <th class="col-actions"></th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Repeat for each artist -->
+      <tr>
+        <!-- Add data binding -->
+        <td class="mono">{{ 'TODO' }}</td>
+        <td>{{ 'TODO' }}</td>
+        <td>{{ 'TODO' }}</td>
+        <td class="right">
+          <!-- Replace 42 with actual artist id -->
+          <a class="button small" [routerLink]="['/artists', 42]">Details</a>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

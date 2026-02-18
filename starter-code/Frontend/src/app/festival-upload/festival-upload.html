@@ -1,0 +1,36 @@
+<div class="page-header">
+    <div>
+        <h1>Upload festival data</h1>
+        <p class="subtitle">Upload a festival .json file to import artists & events</p>
+    </div>
+
+    <div class="actions">
+        <a class="button secondary" routerLink="/artists">Back to list</a>
+    </div>
+</div>
+
+<div class="card">
+    <div class="form-row">
+        <label for="file">Festival file (.json)</label>
+        <input id="file" type="file" accept=".json,application/json" (change)="onFileSelected($event)"
+            [disabled]="loading()" />
+        <div class="hint">The backend will validate the file format and business rules.</div>
+    </div>
+
+    <div class="form-row">
+        <button class="button" (click)="upload()" [disabled]="loading() || !selectedFile()">
+            @if (loading()) {
+            Uploading…
+            } @else {
+            Upload
+            }
+        </button>
+    </div>
+
+    @if (error()) {
+    @let e = error()!;
+    <div class="alert error">
+        <strong>{{ e.errorCode }}:</strong> {{ e.message }}
+    </div>
+    }
+</div>

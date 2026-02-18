@@ -1,0 +1,17 @@
+[
+  {
+    "id": "a4444444-4444-4444-4444-444444444444",
+    "name": "Chaos Singer",
+    "adult": true,
+    "description": "Never shows up for rehearsals.",
+    "events": [
+      {
+        "id": "e7777777-7777-7777-7777-777777777777",
+        "type": "performance",
+        "stageid": "s2222222-2222-2222-2222-222222222222",
+        "begin": "2026-08-15T16:00:00",
+        "end": "2026-08-15T17:30:00"
+      }
+    ]
+  }
+]

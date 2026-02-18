@@ -1,0 +1,51 @@
+{
+    "artists": [
+        {
+            "name": "DJ Pulse",
+            "adult": false,
+            "description": "Electronic music producer known for energetic festival sets."
+        },
+        {
+            "name": "The Midnight Wolves",
+            "adult": true,
+            "description": "Hard rock band with an 18+ stage show."
+        }
+    ],
+    "events": [
+        {
+            "type": "soundcheck",
+            "artistName": "DJ Pulse",
+            "stageName": "Main Stage",
+            "begin": "2025-07-15T10:00:00",
+            "end": "2025-07-15T10:45:00"
+        },
+        {
+            "type": "performance",
+            "artistName": "DJ Pulse",
+            "stageName": "Main Stage",
+            "begin": "2025-07-15T12:00:00",
+            "end": "2025-07-15T14:00:00"
+        },
+        {
+            "type": "soundcheck",
+            "artistName": "The Midnight Wolves",
+            "stageName": "Blue Tent",
+            "begin": "2025-07-15T11:00:00",
+            "end": "2025-07-15T11:45:00"
+        },
+        {
+            "type": "performance",
+            "artistName": "The Midnight Wolves",
+            "stageName": "Blue Tent",
+            "begin": "2025-07-15T15:00:00",
+            "end": "2025-07-15T17:00:00"
+        },
+        {
+            "type": "featuring-performance",
+            "artistName": "DJ Pulse",
+            "stageName": "Blue Tent",
+            "begin": "2025-07-15T16:00:00",
+            "end": "2025-07-15T16:30:00"
+        }
+    ]
+}

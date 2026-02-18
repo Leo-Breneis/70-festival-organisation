@@ -1,0 +1,77 @@
+<div class="page-header">
+    <div>
+        <h1>Artist details</h1>
+        <p class="subtitle">Manage artist info & schedule</p>
+    </div>
+
+    <div class="actions">
+        <a class="button secondary" routerLink="/artists">Back to list</a>
+        <a class="button" routerLink="/artists/upload">Upload another</a>
+    </div>
+</div>
+
+<!-- Loading indicator, display only while loading -->
+<p class="hint">Loading…</p>
+
+<!-- Error message, display only if error -->
+<div class="alert error">
+    <strong>Error:</strong> {{ 'TODO' }}
+</div>
+
+<!-- Main content, display only if data is available -->
+<div class="grid">
+    <div class="card">
+        <h2>Info</h2>
+
+        <dl class="kv">
+            <div>
+                <dt>Id</dt>
+                <dd class="mono">{{ 'TODO' }}</dd>
+            </div>
+            <div>
+                <dt>Name</dt>
+                <dd>{{ 'TODO' }}</dd>
+            </div>
+            <div>
+                <dt>18+</dt>
+                <dd>{{ 'TODO' }}</dd>
+            </div>
+            <div>
+                <dt>Description</dt>
+                <dd>{{ 'TODO' }}</dd>
+            </div>
+        </dl>
+    </div>
+</div>
+
+<div class="card" style="margin-top: 16px;">
+    <h2>Events</h2>
+
+    <!-- Display events only if available -->
+    <p class="hint">No events for this artist.</p>
+
+    <table class="table">
+        <thead>
+            <tr>
+                <th class="col-type">Type</th>
+                <th>Stage</th>
+                <th>Begin</th>
+                <th>End</th>
+                <th class="col-actions"></th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Repeat for each event -->
+            <tr>
+                <td class="mono">{{ 'TODO' }}</td>
+                <td>{{ 'TODO' }}</td>
+                <td>{{ '2025-07-15T12:00:00' | date: 'short' }}</td>
+                <td>{{ '2025-07-15T14:00:00' | date: 'short' }}</td>
+                <td class="right">
+                    <!-- TODO: Add edit action -->
+                    <button class="button small">Edit</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>

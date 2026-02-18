@@ -1,0 +1,10 @@
+{
+    "artists": [
+        {
+            "name": "",
+            "adult": false,
+            "description": "This artist has no name and should fail validation."
+        }
+    ],
+    "events": []
+}
